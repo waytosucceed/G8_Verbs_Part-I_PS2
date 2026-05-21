@@ -1,0 +1,55 @@
+{
+  "heading": "G8_Verbs Part 1(Writing)",
+  "topics": [
+    {
+      "heading": "Verbs Part 1(Writing)",
+      "questions": [
+        {
+          "questionNo": 1,
+          "type": "short",
+          "question": "Create a sentence with the word “Tumultuous”, which means - Very noisy, chaotic or disorganised.",
+          "text_area": "",
+          "answer": ["The courtroom erupted into a tumultuous uproar as the verdict was read, echoing years of tension and unresolved grief."]
+        },
+        {
+          "questionNo": 2,
+          "type": "short",
+          "question": "Create a sentence with the word “Efficacy”, which means - The ability to produce the desired or intended result; effectiveness.",
+          "text_area": "",
+          "answer": ["The efficacy of the new treatment was evident within days, restoring mobility to patients once thought incurable."]
+        },
+        {
+          "questionNo": 3,
+          "type": "short",
+          "question": "Create a sentence with the word “Epistle”, which means - A formal or elegant letter, often used in a literary or religious context.",
+          "text_area": "",
+          "answer": ["She penned a heartfelt epistle to her mentor, expressing gratitude for the wisdom that had shaped her path."]
+        },
+        {
+          "questionNo": 4,
+          "type": "short",
+          "question": "Create a sentence with the word “Sanguineous”, which means - relating to, or containing, blood.",
+          "text_area": "",
+          "answer": ["The battlefield was a sanguineous tableau of valour and tragedy, where courage met its cost in crimson silence."]
+        },
+        {
+          "questionNo": 5,
+          "type": "short",
+          "question": "Create a sentence with the word “Phantasmata”, which means - referring to apparitions, illusions, or supernatural manifestations.",
+          "text_area": "",
+          "answer": ["As the students crossed the hall, strange phantasmata flickered in the shadows, scaring them."]
+        },
+        {
+          "questionNo": 6,
+          "type": "long",
+          "question": "Do you believe in <b>ghosts or paranormal activities</b>? Explain in your own words.<br>(100-150 words)",
+
+          "text_area": "",
+          "answer": [""]
+        }
+
+
+      ]
+    }
+  ]
+}
